@@ -8,6 +8,14 @@ This repository does not modify CesiumJS source code. It uses a 40%-resolution
 cloud-volume pass, a full-resolution surface composite, and Cesium's GLSL
 built-ins.
 
+<p align="center">
+  <img
+    src="docs/cesium-cloud-preview.webp"
+    alt="Volumetric clouds and cloud shadows rendered over central Tokyo in CesiumJS"
+    width="840"
+  >
+</p>
+
 ## What is included
 
 - WGS84 ellipsoidal cloud shell with adjustable base and thickness
