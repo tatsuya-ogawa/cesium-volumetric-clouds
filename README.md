@@ -9,11 +9,17 @@ cloud-volume pass, a full-resolution surface composite, and Cesium's GLSL
 built-ins.
 
 <p align="center">
-  <img
-    src="docs/cesium-cloud-preview.webp"
-    alt="Volumetric clouds and cloud shadows rendered over central Tokyo in CesiumJS"
-    width="840"
-  >
+  <a href="docs/cesium-cloud.mp4?raw=1">
+    <img
+      src="docs/cesium-cloud-preview.webp"
+      alt="Play the Cesium Volumetric Cloud Lab demo"
+      width="840"
+    >
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/cesium-cloud.mp4?raw=1"><strong>▶ Play the 11-second demo</strong></a>
 </p>
 
 ## What is included
